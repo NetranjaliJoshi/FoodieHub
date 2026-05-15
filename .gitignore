@@ -1,0 +1,14 @@
+# frontend
+frontend/node_modules/
+frontend/build/
+
+# backend
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# common
+.env
+
+food-backend/src/main/resources/application.properties
